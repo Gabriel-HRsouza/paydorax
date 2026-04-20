@@ -1,0 +1,245 @@
+# Dependencies
+**/node_modules/
+**/bower_components/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Production builds
+**/dist/
+**/.next/
+frontend/.next/
+backend/dist/
+**/build/
+**/coverage/
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.*.local
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# IDE / Editor
+.vscode/settings.json
+.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*~
+.vscode-test
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Docker
+Dockerfile.*.local
+.dockerignore
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+paydorax.sql
+paydorax.dump
+
+# Testing
+**/coverage/
+**/test-results/
+.nyc_output
+/coverage/
+
+# PaydoraX Secrets (CRÍTICO!)
+paydorax-private-key.pem
+paydorax-public-key.pem
+*.pem
+*.key
+*.crt
+*.cer
+*.jks
+keystore
+client_secret.json
+
+# AWS / Cloud
+.aws/
+config.json
+
+# Vercel
+.vercel
+
+# Netlify
+.netlify/
+
+# Temporary files
+*.tmp
+*.temp
+tmp/
+temp/
+
+# Frontend specific
+.next/
+out/
+build/
+frontend/out/
+frontend/build/
+
+# Backend specific
+backend/dist/
+backend/node_modules/
+backend/.env
+backend/coverage/
+
+# SDKs
+sdk/*/node_modules/
+sdk/*/dist/
+sdk/python/__pycache__/
+sdk/python/*.pyc
+sdk/python/.venv/
+sdk/python/venv/
+sdk/php/vendor/
+
+# Docker volumes
+volumes/
+docker-data/
+
+# Redis/Postgres data
+redis-data/
+postgres-data/
+pgdata/
+
+# Certificados SSL
+ssl/
+certs/
+
+# Logs de produção
+logs/
+*.log.*
+
+# Arquivos de desenvolvimento locais
+.DS_Store
+Thumbs.db
+
+# PaydoraX specific
+paydorax.db
+paydorax.sqlite
+paydorax.log
+webhook-test-data.json
+fraud-model.pkl
+
+# Next.js
+.next/
+out/
+
+# TypeScript
+*.tsbuildinfo
+
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# Microbundle cache
+.rpt2_cache/
+.rts2_cache_cjs/
+.rts2_cache_es/
+.rts2_cache_umd/
+
+# Optional REPL history
+.node_repl_history
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn Integrity file
+.yarn-integrity
+
+# parcel-bundler cache (https://parceljs.org/)
+.cache
+.parcel-cache
+
+# Next.js build output
+.next
+
+# Nuxt.js build / generate output
+.nuxt
+dist
+
+# Gatsby files
+.cache/
+public/
+
+# Packages
+**/.pnp
+.pnp.js
+
+# optional npm cache directory
+.npm
+
+# Optional REPL history
+.node_repl_history
+
+# Expo
+.expo/
+web-build/
+
+# Storybook
+.storybook/out
+.storybook/static
+
+# Temporary folders
+tmp/
+temp/
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraformmodules/
+.override.tf
+.override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Cypress
+cypress/videos
+cypress/screenshots
+
+# Playwright
+playwright-report/
+test-results/
+
+# Commitlint
+.commitlintrc.local.json
+
+# Localstack
+.localstack/
+
+# Helm
+charts/
+
+# Kubernetes
+k3d/

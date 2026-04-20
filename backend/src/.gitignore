@@ -1,0 +1,16 @@
+# NestJS
+dist/
+
+# Local env files
+.env*.local
+
+# Dependencies
+node_modules/
+
+# Database
+*.db
+*.sqlite
+
+# Logs
+*.log
+logs/

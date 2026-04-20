@@ -1,0 +1,16 @@
+# Next.js
+.next/
+out/
+
+# Local env files
+.env*.local
+
+# Logs
+*.log
+
+# Dependencies
+node_modules/
+
+# Testing
+coverage/
+node_modules/
